@@ -1,0 +1,59 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "community.custom_icon_size-2209",
+	"name": "Custom icon size (2.2091 port)",
+	"version": "v1.1.0",
+	"tags": ["joke"],
+	"developers": ["abb2k"],
+	"description": "Change the size of your icons! Unofficial rewrite for GD 2.2091.",
+	"settings": {
+		"mod-enabled": {
+			"type": "bool",
+			"default": true,
+			"name": "Enable",
+			"description": "Enables/Disables the mod"
+		},
+		"icon-size-overall": {
+			"type": "float",
+			"default": 1,
+			"min": 0,
+			"max": 10,
+			"control": { "slider": true, "input": true },
+			"name": "Overall size",
+			"description": "Changes the size of the icon (irrelevant if \"Split X & Y\" is on)",
+			"enable-if": "mod-enabled"
+		},
+		"icon-size-extra-enabled": {
+			"type": "bool",
+			"default": false,
+			"name": "Split X & Y",
+			"description": "Whether to split the X & Y or not"
+		},
+		"icon-size-x": {
+			"type": "float",
+			"default": 1,
+			"min": 0,
+			"max": 10,
+			"control": { "slider": true, "input": true },
+			"enable-if": "mod-enabled && icon-size-extra-enabled",
+			"name": "Scale X",
+			"description": "The scale of the icon on the X axis"
+		},
+		"icon-size-y": {
+			"type": "float",
+			"default": 1,
+			"min": 0,
+			"max": 10,
+			"control": { "slider": true, "input": true },
+			"enable-if": "mod-enabled && icon-size-extra-enabled",
+			"name": "Scale Y",
+			"description": "The scale of the icon on the Y axis"
+		}
+	}
+}
